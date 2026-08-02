@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="MonoPress Studio — a private, browser-based editorial publishing studio by Storitellah.">
+  <title>MonoPress Studio by Storitellah</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#canvas">Skip to canvas</a>
+  <header class="topbar">
+    <div class="brand" aria-label="MonoPress Studio">
+      <span class="brand-mark">M</span>
+      <div><strong>MONOPRESS</strong><span>STUDIO</span></div>
+      <a href="https://storitellah.com" target="_blank" rel="noopener">by Storitellah ↗</a>
+    </div>
+    <nav class="file-actions" aria-label="File actions">
+      <button data-action="new"><i>＋</i> New</button><button data-action="open"><i>↗</i> Open</button>
+      <button data-action="save"><i>⌘</i> Save</button><span class="divider"></span>
+      <button data-action="undo" title="Undo (Ctrl+Z)">↶</button><button data-action="redo" title="Redo (Ctrl+Shift+Z)">↷</button>
+    </nav>
+    <nav class="primary-actions" aria-label="Publishing actions">
+      <button>Templates</button><button>Master pages</button><button data-action="preview">Preview</button>
+      <button class="icon-button" data-action="theme" aria-label="Toggle theme">◐</button>
+      <button class="export-button" data-action="export">Export <span>⌄</span></button>
+    </nav>
+  </header>
+
+  <main class="studio">
+    <aside class="left-rail" aria-label="Asset library">
+      <div class="rail-tabs" role="tablist">
+        <button class="active" data-panel="pages"><span>▤</span>Pages</button>
+        <button data-panel="templates"><span>◫</span>Templates</button>
+        <button data-panel="images"><span>▧</span>Images</button>
+        <button data-panel="assets"><span>◇</span>Assets</button>
+        <button data-panel="shapes"><span>○</span>Shapes</button>
+        <button data-panel="saved"><span>☆</span>Saved</button>
+      </div>
+      <section class="rail-content">
+        <div class="panel-heading"><div><p>DOCUMENT</p><h2>Pages <span id="pageCount">06</span></h2></div><button data-action="addPage" aria-label="Add page">＋</button></div>
+        <div class="page-list" id="pageList"></div>
+        <button class="add-page" data-action="addPage">＋ Add new page</button>
+      </section>
+    </aside>
+
+    <section class="workarea" aria-label="Page editor">
+      <div class="contextbar">
+        <div class="crumb"><span>The Field Journal</span><b>/</b><strong id="spreadLabel">Cover &amp; Contents</strong><em>Saved locally</em></div>
+        <div class="view-tools">
+          <button data-action="grid" class="active" title="Toggle grid">⌗</button><button data-action="guides" class="active" title="Toggle guides">╫</button>
+          <span></span><button data-action="zoomOut">−</button><output id="zoomOutput">72%</output><button data-action="zoomIn">＋</button><button data-action="fit">Fit</button>
+        </div>
+      </div>
+      <div class="ruler ruler-top"><span>0</span><span>50</span><span>100</span><span>150</span><span>200</span><span>250</span></div>
+      <div class="canvas-wrap" id="canvas" tabindex="0">
+        <div class="ruler ruler-side"><span>0</span><span>50</span><span>100</span><span>150</span><span>200</span></div>
+        <div class="spread" id="spread">
+          <article class="paper cover-page" data-page="1">
+            <div class="bleed-guide"></div><div class="safe-guide"></div>
+            <header><span>FIELD NOTES / 001</span><span>SPRING 2026</span></header>
+            <div class="cover-photo" role="img" aria-label="Abstract monochrome mountain landscape"><div class="sun"></div><div class="mountain one"></div><div class="mountain two"></div></div>
+            <div class="vertical-note">JOURNAL OF PLACE &amp; PRACTICE</div>
+            <div class="cover-title" contenteditable="true" spellcheck="false">THE<br>FIELD<br>JOURNAL</div>
+            <footer><span>Stories from the edge<br>of the familiar</span><b>01</b></footer>
+          </article>
+          <article class="paper contents-page" data-page="2">
+            <div class="bleed-guide"></div><div class="safe-guide"></div>
+            <div class="issue">ISSUE 01 — SPRING 2026</div>
+            <h1 contenteditable="true">Contents</h1>
+            <div class="content-grid">
+              <div class="feature-art"><span>ESSAY</span><div class="arch"></div><p>Walking the<br>long way home</p></div>
+              <ol contenteditable="true">
+                <li><b>08</b><span>Field Notes<br><small>A study of slow observation</small></span></li>
+                <li><b>16</b><span>Common Ground<br><small>Portraits from the valley</small></span></li>
+                <li><b>28</b><span>The Quiet Season<br><small>Winter, work and waiting</small></span></li>
+                <li><b>42</b><span>In Practice<br><small>Making with what remains</small></span></li>
+              </ol>
+            </div>
+            <div class="selected-caption" tabindex="0"><span>PORTRAIT SERIES</span><strong>COMMON<br>GROUND</strong><i class="handle tl"></i><i class="handle tr"></i><i class="handle bl"></i><i class="handle br"></i></div>
+            <footer><span>MONOPRESS / FIELD JOURNAL</span><b>02</b></footer>
+          </article>
+        </div>
+        <div class="canvas-hint">Drag to pan · Hold ⌘ to select through · Double-click text to edit</div>
+      </div>
+    </section>
+
+    <aside class="inspector" aria-label="Properties inspector">
+      <div class="inspector-tabs"><button class="active">Design</button><button>Prototype</button></div>
+      <section><button class="section-title" aria-expanded="true">Typography <span>⌃</span></button>
+        <div class="font-row"><select aria-label="Font family"><option>Newsreader</option><option>Inter</option><option>IBM Plex Serif</option></select><select aria-label="Font style"><option>Regular</option><option>Bold</option></select></div>
+        <div class="property-grid"><label><span>Size</span><input value="48 pt"></label><label><span>Line</span><input value="52 pt"></label><label><span>Track</span><input value="−1%"></label><label><span>Align</span><span class="aligns">≡ ≣ ≡</span></label></div>
+      </section>
+      <section><button class="section-title" aria-expanded="true">Layout <span>⌃</span></button>
+        <div class="property-grid"><label><span>X</span><input value="24 mm"></label><label><span>Y</span><input value="108 mm"></label><label><span>W</span><input value="72 mm"></label><label><span>H</span><input value="44 mm"></label></div>
+        <button class="wide-control" data-action="gridSettings">⊞ &nbsp; 6 column editorial grid <span>›</span></button>
+      </section>
+      <section><button class="section-title" aria-expanded="true">Appearance <span>⌃</span></button>
+        <div class="appearance"><span class="swatch"></span><span>Ink Black</span><code>#111111</code><b>100%</b></div>
+        <label class="range"><span>Opacity</span><input type="range" min="0" max="100" value="100"><output>100%</output></label>
+      </section>
+      <section class="layers"><button class="section-title" aria-expanded="true">Layers <span>⌃</span></button>
+        <ul><li><span>◉</span><i>T</i><b>COMMON GROUND</b><em>⌘</em></li><li><span>◉</span><i>▧</i><b>Portrait — Valley 03</b><em>⌘</em></li><li><span>◉</span><i>T</i><b>Contents list</b></li><li><span>◉</span><i>◇</i><b>Page furniture</b></li><li class="locked"><span>◉</span><i>⌗</i><b>Master — A</b><em>▣</em></li></ul>
+      </section>
+      <div class="privacy"><b>● Local-first</b><span>Your work never leaves this device.</span></div>
+    </aside>
+  </main>
+
+  <footer class="timeline">
+    <button class="collapse">⌄</button><div class="timeline-label"><b>PAGES</b><span>6 pages · 3 spreads</span></div>
+    <div class="thumbnails" id="thumbnails"></div>
+    <button class="timeline-add" data-action="addPage">＋</button>
+    <div class="status"><span><i class="status-dot"></i> All changes saved</span><span>A4 · Facing pages</span><a href="https://storitellah.com" target="_blank" rel="noopener">Storitellah ↗</a></div>
+  </footer>
+
+  <dialog id="exportDialog">
+    <form method="dialog"><div class="dialog-head"><div><p>PRODUCTION</p><h2>Export publication</h2></div><button value="cancel" aria-label="Close">×</button></div>
+      <label>Format<select><option>Print-ready PDF</option><option>Web PDF</option><option>PNG</option><option>High-quality JPG</option><option>SVG</option></select></label>
+      <label>Quality<select><option>Press · 300 DPI</option><option>Maximum · 600 DPI</option><option>Web · 144 DPI</option><option>Draft · 72 DPI</option></select></label>
+      <div class="checks"><label><input type="checkbox" checked> Include 3 mm bleed</label><label><input type="checkbox" checked> Crop marks</label><label><input type="checkbox"> CMYK-safe preview</label></div>
+      <p class="notice">Export is generated locally in your browser. No files are uploaded.</p>
+      <button class="export-submit" value="export">Prepare export</button>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <input id="fileInput" type="file" accept=".json,application/json" hidden>
+  <script src="script.js" type="module"></script>
+</body>
+</html>
