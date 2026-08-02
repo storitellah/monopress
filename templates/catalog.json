@@ -1,0 +1,2130 @@
+{
+  "version": 1,
+  "totalTemplates": 250,
+  "editable": true,
+  "families": [
+    {
+      "category": "Editorial Magazine",
+      "count": 30,
+      "roles": [
+        "Cover Story",
+        "Feature Story",
+        "Editorial",
+        "Contents",
+        "Interview",
+        "Opening Spread",
+        "Closing Spread"
+      ]
+    },
+    {
+      "category": "Photography Magazine",
+      "count": 28,
+      "roles": [
+        "Full Bleed",
+        "Portfolio",
+        "Contact Sheet",
+        "Photo Essay",
+        "Minimal",
+        "Gallery",
+        "Documentary"
+      ]
+    },
+    {
+      "category": "Newsletter",
+      "count": 28,
+      "roles": [
+        "Monthly",
+        "Weekly",
+        "Internal",
+        "NGO",
+        "School",
+        "Community",
+        "Corporate"
+      ]
+    },
+    {
+      "category": "Annual Reports",
+      "count": 25,
+      "roles": [
+        "Executive Summary",
+        "Financial",
+        "Research",
+        "NGO",
+        "Development",
+        "Healthcare"
+      ]
+    },
+    {
+      "category": "Newspapers",
+      "count": 25,
+      "roles": [
+        "Front Page",
+        "Feature",
+        "Sports",
+        "Opinion",
+        "Culture",
+        "International",
+        "Local"
+      ]
+    },
+    {
+      "category": "Minimal",
+      "count": 22,
+      "roles": [
+        "Black",
+        "White",
+        "Grid",
+        "Swiss",
+        "Museum"
+      ]
+    },
+    {
+      "category": "Modern Editorial",
+      "count": 25,
+      "roles": [
+        "Fashion",
+        "Lifestyle",
+        "Culture",
+        "Design",
+        "Architecture",
+        "Art"
+      ]
+    },
+    {
+      "category": "Academic",
+      "count": 22,
+      "roles": [
+        "Journal",
+        "Research",
+        "White Paper",
+        "Policy Brief",
+        "Thesis"
+      ]
+    },
+    {
+      "category": "Creative",
+      "count": 25,
+      "roles": [
+        "Experimental",
+        "Typography",
+        "Poster",
+        "Art Book",
+        "Zine"
+      ]
+    },
+    {
+      "category": "Community & Institutional",
+      "count": 20,
+      "roles": [
+        "University",
+        "School",
+        "NGO",
+        "Exhibition",
+        "Event Programme"
+      ]
+    }
+  ],
+  "generation": "Each family expands deterministically into its declared count by cycling roles and grid presets; generated IDs use category-slug plus a zero-padded sequence.",
+  "templates": [
+    {
+      "id": "editorial-magazine-01",
+      "category": "Editorial Magazine",
+      "title": "Cover Story 01",
+      "role": "cover-story",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-02",
+      "category": "Editorial Magazine",
+      "title": "Feature Story 02",
+      "role": "feature-story",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-03",
+      "category": "Editorial Magazine",
+      "title": "Editorial 03",
+      "role": "editorial",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-04",
+      "category": "Editorial Magazine",
+      "title": "Contents 04",
+      "role": "contents",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-05",
+      "category": "Editorial Magazine",
+      "title": "Interview 05",
+      "role": "interview",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-06",
+      "category": "Editorial Magazine",
+      "title": "Opening Spread 06",
+      "role": "opening-spread",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-07",
+      "category": "Editorial Magazine",
+      "title": "Closing Spread 07",
+      "role": "closing-spread",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-08",
+      "category": "Editorial Magazine",
+      "title": "Cover Story 08",
+      "role": "cover-story",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-09",
+      "category": "Editorial Magazine",
+      "title": "Feature Story 09",
+      "role": "feature-story",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-10",
+      "category": "Editorial Magazine",
+      "title": "Editorial 10",
+      "role": "editorial",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-11",
+      "category": "Editorial Magazine",
+      "title": "Contents 11",
+      "role": "contents",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-12",
+      "category": "Editorial Magazine",
+      "title": "Interview 12",
+      "role": "interview",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-13",
+      "category": "Editorial Magazine",
+      "title": "Opening Spread 13",
+      "role": "opening-spread",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-14",
+      "category": "Editorial Magazine",
+      "title": "Closing Spread 14",
+      "role": "closing-spread",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-15",
+      "category": "Editorial Magazine",
+      "title": "Cover Story 15",
+      "role": "cover-story",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-16",
+      "category": "Editorial Magazine",
+      "title": "Feature Story 16",
+      "role": "feature-story",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-17",
+      "category": "Editorial Magazine",
+      "title": "Editorial 17",
+      "role": "editorial",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-18",
+      "category": "Editorial Magazine",
+      "title": "Contents 18",
+      "role": "contents",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-19",
+      "category": "Editorial Magazine",
+      "title": "Interview 19",
+      "role": "interview",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-20",
+      "category": "Editorial Magazine",
+      "title": "Opening Spread 20",
+      "role": "opening-spread",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-21",
+      "category": "Editorial Magazine",
+      "title": "Closing Spread 21",
+      "role": "closing-spread",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-22",
+      "category": "Editorial Magazine",
+      "title": "Cover Story 22",
+      "role": "cover-story",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-23",
+      "category": "Editorial Magazine",
+      "title": "Feature Story 23",
+      "role": "feature-story",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-24",
+      "category": "Editorial Magazine",
+      "title": "Editorial 24",
+      "role": "editorial",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-25",
+      "category": "Editorial Magazine",
+      "title": "Contents 25",
+      "role": "contents",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-26",
+      "category": "Editorial Magazine",
+      "title": "Interview 26",
+      "role": "interview",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-27",
+      "category": "Editorial Magazine",
+      "title": "Opening Spread 27",
+      "role": "opening-spread",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-28",
+      "category": "Editorial Magazine",
+      "title": "Closing Spread 28",
+      "role": "closing-spread",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-29",
+      "category": "Editorial Magazine",
+      "title": "Cover Story 29",
+      "role": "cover-story",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "editorial-magazine-30",
+      "category": "Editorial Magazine",
+      "title": "Feature Story 30",
+      "role": "feature-story",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-01",
+      "category": "Photography Magazine",
+      "title": "Full Bleed 01",
+      "role": "full-bleed",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-02",
+      "category": "Photography Magazine",
+      "title": "Portfolio 02",
+      "role": "portfolio",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-03",
+      "category": "Photography Magazine",
+      "title": "Contact Sheet 03",
+      "role": "contact-sheet",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-04",
+      "category": "Photography Magazine",
+      "title": "Photo Essay 04",
+      "role": "photo-essay",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-05",
+      "category": "Photography Magazine",
+      "title": "Minimal 05",
+      "role": "minimal",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-06",
+      "category": "Photography Magazine",
+      "title": "Gallery 06",
+      "role": "gallery",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-07",
+      "category": "Photography Magazine",
+      "title": "Documentary 07",
+      "role": "documentary",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-08",
+      "category": "Photography Magazine",
+      "title": "Full Bleed 08",
+      "role": "full-bleed",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-09",
+      "category": "Photography Magazine",
+      "title": "Portfolio 09",
+      "role": "portfolio",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-10",
+      "category": "Photography Magazine",
+      "title": "Contact Sheet 10",
+      "role": "contact-sheet",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-11",
+      "category": "Photography Magazine",
+      "title": "Photo Essay 11",
+      "role": "photo-essay",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-12",
+      "category": "Photography Magazine",
+      "title": "Minimal 12",
+      "role": "minimal",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-13",
+      "category": "Photography Magazine",
+      "title": "Gallery 13",
+      "role": "gallery",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-14",
+      "category": "Photography Magazine",
+      "title": "Documentary 14",
+      "role": "documentary",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-15",
+      "category": "Photography Magazine",
+      "title": "Full Bleed 15",
+      "role": "full-bleed",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-16",
+      "category": "Photography Magazine",
+      "title": "Portfolio 16",
+      "role": "portfolio",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-17",
+      "category": "Photography Magazine",
+      "title": "Contact Sheet 17",
+      "role": "contact-sheet",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-18",
+      "category": "Photography Magazine",
+      "title": "Photo Essay 18",
+      "role": "photo-essay",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-19",
+      "category": "Photography Magazine",
+      "title": "Minimal 19",
+      "role": "minimal",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-20",
+      "category": "Photography Magazine",
+      "title": "Gallery 20",
+      "role": "gallery",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-21",
+      "category": "Photography Magazine",
+      "title": "Documentary 21",
+      "role": "documentary",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-22",
+      "category": "Photography Magazine",
+      "title": "Full Bleed 22",
+      "role": "full-bleed",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-23",
+      "category": "Photography Magazine",
+      "title": "Portfolio 23",
+      "role": "portfolio",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-24",
+      "category": "Photography Magazine",
+      "title": "Contact Sheet 24",
+      "role": "contact-sheet",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-25",
+      "category": "Photography Magazine",
+      "title": "Photo Essay 25",
+      "role": "photo-essay",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-26",
+      "category": "Photography Magazine",
+      "title": "Minimal 26",
+      "role": "minimal",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-27",
+      "category": "Photography Magazine",
+      "title": "Gallery 27",
+      "role": "gallery",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "photography-magazine-28",
+      "category": "Photography Magazine",
+      "title": "Documentary 28",
+      "role": "documentary",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "newsletter-01",
+      "category": "Newsletter",
+      "title": "Monthly 01",
+      "role": "monthly",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "newsletter-02",
+      "category": "Newsletter",
+      "title": "Weekly 02",
+      "role": "weekly",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-03",
+      "category": "Newsletter",
+      "title": "Internal 03",
+      "role": "internal",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-04",
+      "category": "Newsletter",
+      "title": "NGO 04",
+      "role": "ngo",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-05",
+      "category": "Newsletter",
+      "title": "School 05",
+      "role": "school",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "newsletter-06",
+      "category": "Newsletter",
+      "title": "Community 06",
+      "role": "community",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "newsletter-07",
+      "category": "Newsletter",
+      "title": "Corporate 07",
+      "role": "corporate",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "newsletter-08",
+      "category": "Newsletter",
+      "title": "Monthly 08",
+      "role": "monthly",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "newsletter-09",
+      "category": "Newsletter",
+      "title": "Weekly 09",
+      "role": "weekly",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-10",
+      "category": "Newsletter",
+      "title": "Internal 10",
+      "role": "internal",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-11",
+      "category": "Newsletter",
+      "title": "NGO 11",
+      "role": "ngo",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-12",
+      "category": "Newsletter",
+      "title": "School 12",
+      "role": "school",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "newsletter-13",
+      "category": "Newsletter",
+      "title": "Community 13",
+      "role": "community",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "newsletter-14",
+      "category": "Newsletter",
+      "title": "Corporate 14",
+      "role": "corporate",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "newsletter-15",
+      "category": "Newsletter",
+      "title": "Monthly 15",
+      "role": "monthly",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "newsletter-16",
+      "category": "Newsletter",
+      "title": "Weekly 16",
+      "role": "weekly",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-17",
+      "category": "Newsletter",
+      "title": "Internal 17",
+      "role": "internal",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-18",
+      "category": "Newsletter",
+      "title": "NGO 18",
+      "role": "ngo",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-19",
+      "category": "Newsletter",
+      "title": "School 19",
+      "role": "school",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "newsletter-20",
+      "category": "Newsletter",
+      "title": "Community 20",
+      "role": "community",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "newsletter-21",
+      "category": "Newsletter",
+      "title": "Corporate 21",
+      "role": "corporate",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "newsletter-22",
+      "category": "Newsletter",
+      "title": "Monthly 22",
+      "role": "monthly",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "newsletter-23",
+      "category": "Newsletter",
+      "title": "Weekly 23",
+      "role": "weekly",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-24",
+      "category": "Newsletter",
+      "title": "Internal 24",
+      "role": "internal",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-25",
+      "category": "Newsletter",
+      "title": "NGO 25",
+      "role": "ngo",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "newsletter-26",
+      "category": "Newsletter",
+      "title": "School 26",
+      "role": "school",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "newsletter-27",
+      "category": "Newsletter",
+      "title": "Community 27",
+      "role": "community",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "newsletter-28",
+      "category": "Newsletter",
+      "title": "Corporate 28",
+      "role": "corporate",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-01",
+      "category": "Annual Reports",
+      "title": "Executive Summary 01",
+      "role": "executive-summary",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-02",
+      "category": "Annual Reports",
+      "title": "Financial 02",
+      "role": "financial",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-03",
+      "category": "Annual Reports",
+      "title": "Research 03",
+      "role": "research",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-04",
+      "category": "Annual Reports",
+      "title": "NGO 04",
+      "role": "ngo",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-05",
+      "category": "Annual Reports",
+      "title": "Development 05",
+      "role": "development",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-06",
+      "category": "Annual Reports",
+      "title": "Healthcare 06",
+      "role": "healthcare",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-07",
+      "category": "Annual Reports",
+      "title": "Executive Summary 07",
+      "role": "executive-summary",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-08",
+      "category": "Annual Reports",
+      "title": "Financial 08",
+      "role": "financial",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-09",
+      "category": "Annual Reports",
+      "title": "Research 09",
+      "role": "research",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-10",
+      "category": "Annual Reports",
+      "title": "NGO 10",
+      "role": "ngo",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-11",
+      "category": "Annual Reports",
+      "title": "Development 11",
+      "role": "development",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-12",
+      "category": "Annual Reports",
+      "title": "Healthcare 12",
+      "role": "healthcare",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-13",
+      "category": "Annual Reports",
+      "title": "Executive Summary 13",
+      "role": "executive-summary",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-14",
+      "category": "Annual Reports",
+      "title": "Financial 14",
+      "role": "financial",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-15",
+      "category": "Annual Reports",
+      "title": "Research 15",
+      "role": "research",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-16",
+      "category": "Annual Reports",
+      "title": "NGO 16",
+      "role": "ngo",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-17",
+      "category": "Annual Reports",
+      "title": "Development 17",
+      "role": "development",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-18",
+      "category": "Annual Reports",
+      "title": "Healthcare 18",
+      "role": "healthcare",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-19",
+      "category": "Annual Reports",
+      "title": "Executive Summary 19",
+      "role": "executive-summary",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-20",
+      "category": "Annual Reports",
+      "title": "Financial 20",
+      "role": "financial",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-21",
+      "category": "Annual Reports",
+      "title": "Research 21",
+      "role": "research",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-22",
+      "category": "Annual Reports",
+      "title": "NGO 22",
+      "role": "ngo",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-23",
+      "category": "Annual Reports",
+      "title": "Development 23",
+      "role": "development",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-24",
+      "category": "Annual Reports",
+      "title": "Healthcare 24",
+      "role": "healthcare",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "annual-reports-25",
+      "category": "Annual Reports",
+      "title": "Executive Summary 25",
+      "role": "executive-summary",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-01",
+      "category": "Newspapers",
+      "title": "Front Page 01",
+      "role": "front-page",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "newspapers-02",
+      "category": "Newspapers",
+      "title": "Feature 02",
+      "role": "feature",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-03",
+      "category": "Newspapers",
+      "title": "Sports 03",
+      "role": "sports",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-04",
+      "category": "Newspapers",
+      "title": "Opinion 04",
+      "role": "opinion",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-05",
+      "category": "Newspapers",
+      "title": "Culture 05",
+      "role": "culture",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "newspapers-06",
+      "category": "Newspapers",
+      "title": "International 06",
+      "role": "international",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "newspapers-07",
+      "category": "Newspapers",
+      "title": "Local 07",
+      "role": "local",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "newspapers-08",
+      "category": "Newspapers",
+      "title": "Front Page 08",
+      "role": "front-page",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "newspapers-09",
+      "category": "Newspapers",
+      "title": "Feature 09",
+      "role": "feature",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-10",
+      "category": "Newspapers",
+      "title": "Sports 10",
+      "role": "sports",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-11",
+      "category": "Newspapers",
+      "title": "Opinion 11",
+      "role": "opinion",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-12",
+      "category": "Newspapers",
+      "title": "Culture 12",
+      "role": "culture",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "newspapers-13",
+      "category": "Newspapers",
+      "title": "International 13",
+      "role": "international",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "newspapers-14",
+      "category": "Newspapers",
+      "title": "Local 14",
+      "role": "local",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "newspapers-15",
+      "category": "Newspapers",
+      "title": "Front Page 15",
+      "role": "front-page",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "newspapers-16",
+      "category": "Newspapers",
+      "title": "Feature 16",
+      "role": "feature",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-17",
+      "category": "Newspapers",
+      "title": "Sports 17",
+      "role": "sports",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-18",
+      "category": "Newspapers",
+      "title": "Opinion 18",
+      "role": "opinion",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-19",
+      "category": "Newspapers",
+      "title": "Culture 19",
+      "role": "culture",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "newspapers-20",
+      "category": "Newspapers",
+      "title": "International 20",
+      "role": "international",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "newspapers-21",
+      "category": "Newspapers",
+      "title": "Local 21",
+      "role": "local",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "newspapers-22",
+      "category": "Newspapers",
+      "title": "Front Page 22",
+      "role": "front-page",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "newspapers-23",
+      "category": "Newspapers",
+      "title": "Feature 23",
+      "role": "feature",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-24",
+      "category": "Newspapers",
+      "title": "Sports 24",
+      "role": "sports",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "newspapers-25",
+      "category": "Newspapers",
+      "title": "Opinion 25",
+      "role": "opinion",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "minimal-01",
+      "category": "Minimal",
+      "title": "Black 01",
+      "role": "black",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "minimal-02",
+      "category": "Minimal",
+      "title": "White 02",
+      "role": "white",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "minimal-03",
+      "category": "Minimal",
+      "title": "Grid 03",
+      "role": "grid",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "minimal-04",
+      "category": "Minimal",
+      "title": "Swiss 04",
+      "role": "swiss",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "minimal-05",
+      "category": "Minimal",
+      "title": "Museum 05",
+      "role": "museum",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "minimal-06",
+      "category": "Minimal",
+      "title": "Black 06",
+      "role": "black",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "minimal-07",
+      "category": "Minimal",
+      "title": "White 07",
+      "role": "white",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "minimal-08",
+      "category": "Minimal",
+      "title": "Grid 08",
+      "role": "grid",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "minimal-09",
+      "category": "Minimal",
+      "title": "Swiss 09",
+      "role": "swiss",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "minimal-10",
+      "category": "Minimal",
+      "title": "Museum 10",
+      "role": "museum",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "minimal-11",
+      "category": "Minimal",
+      "title": "Black 11",
+      "role": "black",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "minimal-12",
+      "category": "Minimal",
+      "title": "White 12",
+      "role": "white",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "minimal-13",
+      "category": "Minimal",
+      "title": "Grid 13",
+      "role": "grid",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "minimal-14",
+      "category": "Minimal",
+      "title": "Swiss 14",
+      "role": "swiss",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "minimal-15",
+      "category": "Minimal",
+      "title": "Museum 15",
+      "role": "museum",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "minimal-16",
+      "category": "Minimal",
+      "title": "Black 16",
+      "role": "black",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "minimal-17",
+      "category": "Minimal",
+      "title": "White 17",
+      "role": "white",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "minimal-18",
+      "category": "Minimal",
+      "title": "Grid 18",
+      "role": "grid",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "minimal-19",
+      "category": "Minimal",
+      "title": "Swiss 19",
+      "role": "swiss",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "minimal-20",
+      "category": "Minimal",
+      "title": "Museum 20",
+      "role": "museum",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "minimal-21",
+      "category": "Minimal",
+      "title": "Black 21",
+      "role": "black",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "minimal-22",
+      "category": "Minimal",
+      "title": "White 22",
+      "role": "white",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-01",
+      "category": "Modern Editorial",
+      "title": "Fashion 01",
+      "role": "fashion",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-02",
+      "category": "Modern Editorial",
+      "title": "Lifestyle 02",
+      "role": "lifestyle",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-03",
+      "category": "Modern Editorial",
+      "title": "Culture 03",
+      "role": "culture",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-04",
+      "category": "Modern Editorial",
+      "title": "Design 04",
+      "role": "design",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-05",
+      "category": "Modern Editorial",
+      "title": "Architecture 05",
+      "role": "architecture",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-06",
+      "category": "Modern Editorial",
+      "title": "Art 06",
+      "role": "art",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-07",
+      "category": "Modern Editorial",
+      "title": "Fashion 07",
+      "role": "fashion",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-08",
+      "category": "Modern Editorial",
+      "title": "Lifestyle 08",
+      "role": "lifestyle",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-09",
+      "category": "Modern Editorial",
+      "title": "Culture 09",
+      "role": "culture",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-10",
+      "category": "Modern Editorial",
+      "title": "Design 10",
+      "role": "design",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-11",
+      "category": "Modern Editorial",
+      "title": "Architecture 11",
+      "role": "architecture",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-12",
+      "category": "Modern Editorial",
+      "title": "Art 12",
+      "role": "art",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-13",
+      "category": "Modern Editorial",
+      "title": "Fashion 13",
+      "role": "fashion",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-14",
+      "category": "Modern Editorial",
+      "title": "Lifestyle 14",
+      "role": "lifestyle",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-15",
+      "category": "Modern Editorial",
+      "title": "Culture 15",
+      "role": "culture",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-16",
+      "category": "Modern Editorial",
+      "title": "Design 16",
+      "role": "design",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-17",
+      "category": "Modern Editorial",
+      "title": "Architecture 17",
+      "role": "architecture",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-18",
+      "category": "Modern Editorial",
+      "title": "Art 18",
+      "role": "art",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-19",
+      "category": "Modern Editorial",
+      "title": "Fashion 19",
+      "role": "fashion",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-20",
+      "category": "Modern Editorial",
+      "title": "Lifestyle 20",
+      "role": "lifestyle",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-21",
+      "category": "Modern Editorial",
+      "title": "Culture 21",
+      "role": "culture",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-22",
+      "category": "Modern Editorial",
+      "title": "Design 22",
+      "role": "design",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-23",
+      "category": "Modern Editorial",
+      "title": "Architecture 23",
+      "role": "architecture",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-24",
+      "category": "Modern Editorial",
+      "title": "Art 24",
+      "role": "art",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "modern-editorial-25",
+      "category": "Modern Editorial",
+      "title": "Fashion 25",
+      "role": "fashion",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "academic-01",
+      "category": "Academic",
+      "title": "Journal 01",
+      "role": "journal",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "academic-02",
+      "category": "Academic",
+      "title": "Research 02",
+      "role": "research",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "academic-03",
+      "category": "Academic",
+      "title": "White Paper 03",
+      "role": "white-paper",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "academic-04",
+      "category": "Academic",
+      "title": "Policy Brief 04",
+      "role": "policy-brief",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "academic-05",
+      "category": "Academic",
+      "title": "Thesis 05",
+      "role": "thesis",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "academic-06",
+      "category": "Academic",
+      "title": "Journal 06",
+      "role": "journal",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "academic-07",
+      "category": "Academic",
+      "title": "Research 07",
+      "role": "research",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "academic-08",
+      "category": "Academic",
+      "title": "White Paper 08",
+      "role": "white-paper",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "academic-09",
+      "category": "Academic",
+      "title": "Policy Brief 09",
+      "role": "policy-brief",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "academic-10",
+      "category": "Academic",
+      "title": "Thesis 10",
+      "role": "thesis",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "academic-11",
+      "category": "Academic",
+      "title": "Journal 11",
+      "role": "journal",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "academic-12",
+      "category": "Academic",
+      "title": "Research 12",
+      "role": "research",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "academic-13",
+      "category": "Academic",
+      "title": "White Paper 13",
+      "role": "white-paper",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "academic-14",
+      "category": "Academic",
+      "title": "Policy Brief 14",
+      "role": "policy-brief",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "academic-15",
+      "category": "Academic",
+      "title": "Thesis 15",
+      "role": "thesis",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "academic-16",
+      "category": "Academic",
+      "title": "Journal 16",
+      "role": "journal",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "academic-17",
+      "category": "Academic",
+      "title": "Research 17",
+      "role": "research",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "academic-18",
+      "category": "Academic",
+      "title": "White Paper 18",
+      "role": "white-paper",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "academic-19",
+      "category": "Academic",
+      "title": "Policy Brief 19",
+      "role": "policy-brief",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "academic-20",
+      "category": "Academic",
+      "title": "Thesis 20",
+      "role": "thesis",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "academic-21",
+      "category": "Academic",
+      "title": "Journal 21",
+      "role": "journal",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "academic-22",
+      "category": "Academic",
+      "title": "Research 22",
+      "role": "research",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "creative-01",
+      "category": "Creative",
+      "title": "Experimental 01",
+      "role": "experimental",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "creative-02",
+      "category": "Creative",
+      "title": "Typography 02",
+      "role": "typography",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "creative-03",
+      "category": "Creative",
+      "title": "Poster 03",
+      "role": "poster",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "creative-04",
+      "category": "Creative",
+      "title": "Art Book 04",
+      "role": "art-book",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "creative-05",
+      "category": "Creative",
+      "title": "Zine 05",
+      "role": "zine",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "creative-06",
+      "category": "Creative",
+      "title": "Experimental 06",
+      "role": "experimental",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "creative-07",
+      "category": "Creative",
+      "title": "Typography 07",
+      "role": "typography",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "creative-08",
+      "category": "Creative",
+      "title": "Poster 08",
+      "role": "poster",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "creative-09",
+      "category": "Creative",
+      "title": "Art Book 09",
+      "role": "art-book",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "creative-10",
+      "category": "Creative",
+      "title": "Zine 10",
+      "role": "zine",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "creative-11",
+      "category": "Creative",
+      "title": "Experimental 11",
+      "role": "experimental",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "creative-12",
+      "category": "Creative",
+      "title": "Typography 12",
+      "role": "typography",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "creative-13",
+      "category": "Creative",
+      "title": "Poster 13",
+      "role": "poster",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "creative-14",
+      "category": "Creative",
+      "title": "Art Book 14",
+      "role": "art-book",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "creative-15",
+      "category": "Creative",
+      "title": "Zine 15",
+      "role": "zine",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "creative-16",
+      "category": "Creative",
+      "title": "Experimental 16",
+      "role": "experimental",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "creative-17",
+      "category": "Creative",
+      "title": "Typography 17",
+      "role": "typography",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "creative-18",
+      "category": "Creative",
+      "title": "Poster 18",
+      "role": "poster",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "creative-19",
+      "category": "Creative",
+      "title": "Art Book 19",
+      "role": "art-book",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "creative-20",
+      "category": "Creative",
+      "title": "Zine 20",
+      "role": "zine",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "creative-21",
+      "category": "Creative",
+      "title": "Experimental 21",
+      "role": "experimental",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "creative-22",
+      "category": "Creative",
+      "title": "Typography 22",
+      "role": "typography",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "creative-23",
+      "category": "Creative",
+      "title": "Poster 23",
+      "role": "poster",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "creative-24",
+      "category": "Creative",
+      "title": "Art Book 24",
+      "role": "art-book",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "creative-25",
+      "category": "Creative",
+      "title": "Zine 25",
+      "role": "zine",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-01",
+      "category": "Community & Institutional",
+      "title": "University 01",
+      "role": "university",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-02",
+      "category": "Community & Institutional",
+      "title": "School 02",
+      "role": "school",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-03",
+      "category": "Community & Institutional",
+      "title": "NGO 03",
+      "role": "ngo",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-04",
+      "category": "Community & Institutional",
+      "title": "Exhibition 04",
+      "role": "exhibition",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-05",
+      "category": "Community & Institutional",
+      "title": "Event Programme 05",
+      "role": "event-programme",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-06",
+      "category": "Community & Institutional",
+      "title": "University 06",
+      "role": "university",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-07",
+      "category": "Community & Institutional",
+      "title": "School 07",
+      "role": "school",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-08",
+      "category": "Community & Institutional",
+      "title": "NGO 08",
+      "role": "ngo",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-09",
+      "category": "Community & Institutional",
+      "title": "Exhibition 09",
+      "role": "exhibition",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-10",
+      "category": "Community & Institutional",
+      "title": "Event Programme 10",
+      "role": "event-programme",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-11",
+      "category": "Community & Institutional",
+      "title": "University 11",
+      "role": "university",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-12",
+      "category": "Community & Institutional",
+      "title": "School 12",
+      "role": "school",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-13",
+      "category": "Community & Institutional",
+      "title": "NGO 13",
+      "role": "ngo",
+      "grid": "baseline",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-14",
+      "category": "Community & Institutional",
+      "title": "Exhibition 14",
+      "role": "exhibition",
+      "grid": "newspaper",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-15",
+      "category": "Community & Institutional",
+      "title": "Event Programme 15",
+      "role": "event-programme",
+      "grid": "single",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-16",
+      "category": "Community & Institutional",
+      "title": "University 16",
+      "role": "university",
+      "grid": "two-column",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-17",
+      "category": "Community & Institutional",
+      "title": "School 17",
+      "role": "school",
+      "grid": "three-column",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-18",
+      "category": "Community & Institutional",
+      "title": "NGO 18",
+      "role": "ngo",
+      "grid": "six-column",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-19",
+      "category": "Community & Institutional",
+      "title": "Exhibition 19",
+      "role": "exhibition",
+      "grid": "modular",
+      "editable": true
+    },
+    {
+      "id": "community-institutional-20",
+      "category": "Community & Institutional",
+      "title": "Event Programme 20",
+      "role": "event-programme",
+      "grid": "baseline",
+      "editable": true
+    }
+  ]
+}
