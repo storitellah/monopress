@@ -1,0 +1,15 @@
+{
+  "licenseNote":"All imagery is represented by geometric placeholders; replace with appropriately licensed local assets.",
+  "projects":[
+    {"title":"North Light","type":"Photography magazine","pages":48,"master":"Photo Essay"},
+    {"title":"Impact / 2025","type":"NGO annual report","pages":36,"master":"Impact Report"},
+    {"title":"The Neighbourhood Dispatch","type":"Community newsletter","pages":8,"master":"Community"},
+    {"title":"Review of Field Studies","type":"University journal","pages":64,"master":"Academic"},
+    {"title":"Studio Monthly","type":"Monthly newsletter","pages":12,"master":"Monthly"},
+    {"title":"The Civic Record","type":"Newspaper","pages":24,"master":"Compact News"},
+    {"title":"The Long Road North","type":"Travel magazine","pages":56,"master":"Travel Feature"},
+    {"title":"Studies in Stillness","type":"Fine art publication","pages":72,"master":"Museum"},
+    {"title":"Common Ground","type":"Documentary magazine","pages":44,"master":"Documentary"},
+    {"title":"Material Memory","type":"Exhibition catalogue","pages":80,"master":"Catalogue"}
+  ]
+}

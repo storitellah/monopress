@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="MonoPress Studio — a private, browser-based editorial publishing studio by Storitellah.">
+  <title>MonoPress Studio by Storitellah</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#canvas">Skip to canvas</a>
+  <header class="topbar">
+    <div class="brand" aria-label="MonoPress Studio">
+      <span class="brand-mark">M</span>
+      <div><strong>MONOPRESS</strong><span>STUDIO</span></div>
+      <a href="https://storitellah.com" target="_blank" rel="noopener">by Storitellah ↗</a>
+    </div>
+    <nav class="file-actions" aria-label="File actions">
+      <button data-action="new"><i>＋</i> New</button><button data-action="open"><i>↗</i> Open</button>
+      <button data-action="save"><i>⌘</i> Save</button><span class="divider"></span>
+      <button data-action="undo" title="Undo (Ctrl+Z)">↶</button><button data-action="redo" title="Redo (Ctrl+Shift+Z)">↷</button>
+    </nav>
+    <nav class="primary-actions" aria-label="Publishing actions">
+      <button data-action="showTemplates">Templates</button><button data-action="masterPages">Master pages</button><button data-action="preview">Preview</button>
+      <button class="icon-button" data-action="theme" aria-label="Toggle theme">◐</button>
+      <button class="export-button" data-action="export">Export <span>⌄</span></button>
+    </nav>
+  </header>
+
+  <main class="studio">
+    <aside class="left-rail" aria-label="Asset library">
+      <div class="rail-tabs" role="tablist">
+        <button class="active" data-panel="pages"><span>▤</span>Pages</button>
+        <button data-panel="templates"><span>◫</span>Templates</button>
+        <button data-panel="images"><span>▧</span>Images</button>
+        <button data-panel="assets"><span>◇</span>Assets</button>
+        <button data-panel="shapes"><span>○</span>Shapes</button>
+        <button data-panel="saved"><span>☆</span>Saved</button>
+      </div>
+      <section class="rail-content" id="pagesPanel" data-library-panel="pages">
+        <div class="panel-heading"><div><p>DOCUMENT</p><h2>Pages <span id="pageCount">06</span></h2></div><button data-action="addPage" aria-label="Add page">＋</button></div>
+        <div class="page-list" id="pageList"></div>
+        <button class="add-page" data-action="addPage">＋ Add new page</button>
+      </section>
+      <section class="rail-content library-panel" data-library-panel="templates" hidden>
+        <div class="panel-heading"><div><p>LIBRARY</p><h2>Templates <span>250</span></h2></div></div>
+        <label class="library-search"><span>⌕</span><input id="templateSearch" type="search" placeholder="Search templates" aria-label="Search templates"></label>
+        <select id="templateCategory" aria-label="Template category"><option value="">All categories</option></select>
+        <div class="template-list" id="templateList" aria-live="polite"></div>
+      </section>
+      <section class="rail-content library-panel" data-library-panel="images" hidden>
+        <div class="panel-heading"><div><p>MEDIA</p><h2>Images</h2></div></div>
+        <button class="library-cta" data-action="uploadImage">＋ Upload image</button>
+        <p class="panel-help">JPG, PNG, or WebP · maximum 12 MB. Images stay on this device.</p>
+        <div class="empty-library"><b>▧</b><span>No images yet</span><small>Upload an image to place it on the active page.</small></div>
+      </section>
+      <section class="rail-content library-panel" data-library-panel="assets" hidden>
+        <div class="panel-heading"><div><p>INSERT</p><h2>Assets</h2></div></div>
+        <div class="asset-grid"><button data-insert="text"><b>T</b><span>Text frame</span></button><button data-insert="quote"><b>“</b><span>Pull quote</span></button><button data-insert="caption"><b>C</b><span>Caption</span></button><button data-insert="rule"><b>―</b><span>Rule</span></button><button data-insert="fact"><b>i</b><span>Fact box</span></button><button data-insert="image"><b>▧</b><span>Image</span></button></div>
+      </section>
+      <section class="rail-content library-panel" data-library-panel="shapes" hidden>
+        <div class="panel-heading"><div><p>INSERT</p><h2>Shapes</h2></div></div>
+        <div class="shape-grid"><button data-shape="rectangle" aria-label="Insert rectangle">□</button><button data-shape="circle" aria-label="Insert circle">○</button><button data-shape="line" aria-label="Insert line">╱</button><button data-shape="triangle" aria-label="Insert triangle">△</button></div>
+      </section>
+      <section class="rail-content library-panel" data-library-panel="saved" hidden>
+        <div class="panel-heading"><div><p>YOUR LIBRARY</p><h2>Saved layouts</h2></div></div>
+        <button class="library-cta" data-action="saveLayout">＋ Save current spread</button>
+        <div class="saved-layouts" id="savedLayouts"><p class="panel-help">No saved layouts yet.</p></div>
+      </section>
+    </aside>
+
+    <section class="workarea" aria-label="Page editor">
+      <div class="contextbar">
+        <div class="crumb"><span>The Field Journal</span><b>/</b><strong id="spreadLabel">Cover &amp; Contents</strong><em>Saved locally</em></div>
+        <div class="view-tools">
+          <button data-action="grid" class="active" title="Toggle grid">⌗</button><button data-action="guides" class="active" title="Toggle guides">╫</button>
+          <span></span><button data-action="zoomOut">−</button><output id="zoomOutput">72%</output><button data-action="zoomIn">＋</button><button data-action="fit">Fit</button>
+        </div>
+      </div>
+      <div class="ruler ruler-top"><span>0</span><span>50</span><span>100</span><span>150</span><span>200</span><span>250</span></div>
+      <div class="canvas-wrap" id="canvas" tabindex="0">
+        <div class="ruler ruler-side"><span>0</span><span>50</span><span>100</span><span>150</span><span>200</span></div>
+        <div class="spread" id="spread">
+          <article class="paper cover-page" data-page="1">
+            <div class="bleed-guide"></div><div class="safe-guide"></div>
+            <header><span>FIELD NOTES / 001</span><span>SPRING 2026</span></header>
+            <div class="cover-photo" role="img" aria-label="Abstract monochrome mountain landscape"><div class="sun"></div><div class="mountain one"></div><div class="mountain two"></div></div>
+            <div class="vertical-note">JOURNAL OF PLACE &amp; PRACTICE</div>
+            <div class="cover-title" contenteditable="true" spellcheck="false">THE<br>FIELD<br>JOURNAL</div>
+            <footer><span>Stories from the edge<br>of the familiar</span><b>01</b></footer>
+          </article>
+          <article class="paper contents-page" data-page="2">
+            <div class="bleed-guide"></div><div class="safe-guide"></div>
+            <div class="issue">ISSUE 01 — SPRING 2026</div>
+            <h1 contenteditable="true">Contents</h1>
+            <div class="content-grid">
+              <div class="feature-art"><span>ESSAY</span><div class="arch"></div><p>Walking the<br>long way home</p></div>
+              <ol contenteditable="true">
+                <li><b>08</b><span>Field Notes<br><small>A study of slow observation</small></span></li>
+                <li><b>16</b><span>Common Ground<br><small>Portraits from the valley</small></span></li>
+                <li><b>28</b><span>The Quiet Season<br><small>Winter, work and waiting</small></span></li>
+                <li><b>42</b><span>In Practice<br><small>Making with what remains</small></span></li>
+              </ol>
+            </div>
+            <div class="selected-caption" tabindex="0"><span>PORTRAIT SERIES</span><strong>COMMON<br>GROUND</strong><i class="handle tl"></i><i class="handle tr"></i><i class="handle bl"></i><i class="handle br"></i></div>
+            <footer><span>MONOPRESS / FIELD JOURNAL</span><b>02</b></footer>
+          </article>
+        </div>
+        <div class="canvas-hint">Drag to pan · Hold ⌘ to select through · Double-click text to edit</div>
+      </div>
+    </section>
+
+    <aside class="inspector" aria-label="Properties inspector">
+      <div class="inspector-tabs"><button class="active">Design</button><button>Prototype</button></div>
+      <section><button class="section-title" aria-expanded="true">Typography <span>⌃</span></button>
+        <div class="font-row"><select id="fontFamily" aria-label="Font family"><option value="Georgia,serif">Newsreader</option><option value="Inter,Arial,sans-serif">Inter</option><option value="'Times New Roman',serif">IBM Plex Serif</option></select><select id="fontWeight" aria-label="Font style"><option value="400">Regular</option><option value="700">Bold</option></select></div>
+        <div class="property-grid"><label><span>Size</span><input id="fontSize" type="number" min="6" max="200" value="48"></label><label><span>Line</span><input id="lineHeight" type="number" min="6" max="240" value="52"></label><label><span>Track</span><input id="letterSpacing" type="number" min="-10" max="50" value="-1"></label><label><span>Align</span><span class="aligns"><button data-align="left">≡</button> <button data-align="center">≣</button> <button data-align="right">≡</button></span></label></div>
+      </section>
+      <section><button class="section-title" aria-expanded="true">Layout <span>⌃</span></button>
+        <div class="property-grid"><label><span>X</span><input id="positionX" type="number" value="24"></label><label><span>Y</span><input id="positionY" type="number" value="108"></label><label><span>W</span><input id="elementWidth" type="number" min="10" value="72"></label><label><span>H</span><input id="elementHeight" type="number" min="10" value="44"></label></div>
+        <button class="wide-control" data-action="gridSettings">⊞ &nbsp; 6 column editorial grid <span>›</span></button>
+      </section>
+      <section><button class="section-title" aria-expanded="true">Appearance <span>⌃</span></button>
+        <div class="appearance"><input id="elementColor" class="swatch" type="color" value="#111111" aria-label="Element colour"><span>Element colour</span><code id="colorValue">#111111</code><b>100%</b></div>
+        <label class="range"><span>Opacity</span><input id="elementOpacity" type="range" min="0" max="100" value="100"><output id="opacityValue">100%</output></label>
+      </section>
+      <section class="layers"><button class="section-title" aria-expanded="true">Layers <span>⌃</span></button>
+        <ul><li><span>◉</span><i>T</i><b>COMMON GROUND</b><em>⌘</em></li><li><span>◉</span><i>▧</i><b>Portrait — Valley 03</b><em>⌘</em></li><li><span>◉</span><i>T</i><b>Contents list</b></li><li><span>◉</span><i>◇</i><b>Page furniture</b></li><li class="locked"><span>◉</span><i>⌗</i><b>Master — A</b><em>▣</em></li></ul>
+      </section>
+      <div class="privacy"><b>● Local-first</b><span>Your work never leaves this device.</span></div>
+    </aside>
+  </main>
+
+  <footer class="timeline">
+    <button class="collapse">⌄</button><div class="timeline-label"><b>PAGES</b><span>6 pages · 3 spreads</span></div>
+    <div class="thumbnails" id="thumbnails"></div>
+    <button class="timeline-add" data-action="addPage">＋</button>
+    <div class="status"><span><i class="status-dot"></i> All changes saved</span><span>A4 · Facing pages</span><a href="https://storitellah.com" target="_blank" rel="noopener">Storitellah ↗</a></div>
+  </footer>
+
+  <dialog id="exportDialog">
+    <form method="dialog"><div class="dialog-head"><div><p>PRODUCTION</p><h2>Export publication</h2></div><button value="cancel" aria-label="Close">×</button></div>
+      <label>Format<select><option>Print-ready PDF</option><option>Web PDF</option><option>PNG</option><option>High-quality JPG</option><option>SVG</option></select></label>
+      <label>Quality<select><option>Press · 300 DPI</option><option>Maximum · 600 DPI</option><option>Web · 144 DPI</option><option>Draft · 72 DPI</option></select></label>
+      <div class="checks"><label><input type="checkbox" checked> Include 3 mm bleed</label><label><input type="checkbox" checked> Crop marks</label><label><input type="checkbox"> CMYK-safe preview</label></div>
+      <p class="notice">Export is generated locally in your browser. No files are uploaded.</p>
+      <button class="export-submit" value="export">Prepare export</button>
+    </form>
+  </dialog>
+  <dialog id="masterDialog">
+    <form method="dialog"><div class="dialog-head"><div><p>DOCUMENT SYSTEM</p><h2>Master pages</h2></div><button value="cancel" aria-label="Close">×</button></div>
+      <div class="master-list"><button value="cancel" data-master="A"><span class="master-preview">A</span><b>Editorial — A</b><small>Running title · folio · 6 columns</small></button><button value="cancel" data-master="B"><span class="master-preview">B</span><b>Feature — B</b><small>Full bleed · folio · baseline grid</small></button><button value="cancel" data-master="none"><span class="master-preview">∅</span><b>No master</b><small>Blank page</small></button></div>
+      <button class="library-cta" value="cancel" data-action="newMaster">＋ Create master page</button>
+    </form>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <input id="fileInput" type="file" accept=".json,application/json" hidden>
+  <input id="imageInput" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+  <script src="script.js" type="module"></script>
+</body>
+</html>
